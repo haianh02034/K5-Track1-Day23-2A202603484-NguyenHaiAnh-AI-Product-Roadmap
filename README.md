@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Nguyễn Hải Anh
+- Mã học viên: 2A202603484
+- Lớp: K5-Track1
+- Sản phẩm AI: Trợ lý AI sàng lọc CV và tóm tắt năng lực ứng viên cho chuyên viên tuyển dụng (HR), giúp phát hiện hồ sơ sát ngưỡng và giảm tỷ lệ loại oan ứng viên.
 
 | Nhiệm vụ | File |
 |---|---|
